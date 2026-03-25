@@ -1,0 +1,42 @@
+{
+  "name": "obsidianbrain",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "src/cli.ts",
+  "bin": {
+    "obsidianbrain": "./src/cli.ts"
+  },
+  "scripts": {
+    "init": "tsx src/cli.ts init",
+    "pull": "tsx src/cli.ts pull",
+    "push": "tsx src/cli.ts push",
+    "sync": "tsx src/cli.ts sync",
+    "mirror": "tsx src/cli.ts mirror",
+    "documents": "tsx src/cli.ts documents",
+    "status": "tsx src/cli.ts status",
+    "relink": "tsx src/cli.ts relink",
+    "stats": "tsx src/cli.ts stats",
+    "regenerate": "tsx src/regenerate.ts",
+    "full": "tsx src/cli.ts pull && tsx src/cli.ts documents && tsx src/cli.ts relink"
+  },
+  "keywords": ["obsidian", "open-brain", "supabase", "sync"],
+  "author": "Clint Moody",
+  "license": "MIT",
+  "description": "Bidirectional sync between Open Brain (Supabase) and Obsidian",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.99.2",
+    "chalk": "^5.6.2",
+    "commander": "^14.0.3",
+    "dotenv": "^17.3.1",
+    "glob": "^13.0.6",
+    "gray-matter": "^4.0.3",
+    "mammoth": "^1.12.0",
+    "yaml": "^2.8.2",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}

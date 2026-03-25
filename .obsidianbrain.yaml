@@ -1,0 +1,24 @@
+# ObsidianBrain Configuration
+# Copy this to .obsidianbrain.yaml and fill in your values
+# Credentials go in .env (see .env.example)
+
+supabase:
+  url: "${SUPABASE_URL}"
+  service_key: "${SUPABASE_SERVICE_KEY}"
+
+edge_functions:
+  ingest_url: "${SUPABASE_INGEST_URL}"
+
+vault:
+  # Path where your Obsidian vault will live
+  path: "./vault"
+
+documents:
+  # Path to a folder of .md/.docx files to import (optional)
+  source_path: "./documents"
+
+sync:
+  mode: "mirror"
+  conflict_strategy: "ask"
+  batch_size: 50
+  dry_run: false

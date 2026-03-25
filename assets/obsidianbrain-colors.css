@@ -1,0 +1,230 @@
+/* ============================================================
+   ObsidianBrain Color System
+   Color-codes thoughts by type throughout the entire UI
+   ============================================================ */
+
+/* ---- Color Palette ---- */
+:root {
+  /* Thought types */
+  --ob-observation: #4ea8de;   /* Blue */
+  --ob-task: #f4845f;          /* Orange-red */
+  --ob-idea: #57cc99;          /* Green */
+  --ob-reference: #a78bfa;     /* Purple */
+  --ob-person-note: #f9c74f;   /* Gold */
+
+  /* Structural */
+  --ob-topic: #818cf8;         /* Indigo */
+  --ob-people: #fb923c;        /* Warm orange */
+  --ob-document: #94a3b8;      /* Slate */
+
+  /* Status */
+  --ob-deprecated: #6b7280;    /* Gray */
+  --ob-superseded: #9ca3af;    /* Light gray */
+}
+
+/* ---- Inline Tags ---- */
+/* Type tags in reading/live-preview mode */
+a.tag[href="#thought/observation"],
+a.tag[href="#observation"] {
+  background-color: color-mix(in srgb, var(--ob-observation) 20%, transparent);
+  color: var(--ob-observation) !important;
+  border: 1px solid color-mix(in srgb, var(--ob-observation) 40%, transparent);
+}
+
+a.tag[href="#thought/task"],
+a.tag[href="#task"] {
+  background-color: color-mix(in srgb, var(--ob-task) 20%, transparent);
+  color: var(--ob-task) !important;
+  border: 1px solid color-mix(in srgb, var(--ob-task) 40%, transparent);
+}
+
+a.tag[href="#thought/idea"],
+a.tag[href="#idea"] {
+  background-color: color-mix(in srgb, var(--ob-idea) 20%, transparent);
+  color: var(--ob-idea) !important;
+  border: 1px solid color-mix(in srgb, var(--ob-idea) 40%, transparent);
+}
+
+a.tag[href="#thought/reference"],
+a.tag[href="#reference"] {
+  background-color: color-mix(in srgb, var(--ob-reference) 20%, transparent);
+  color: var(--ob-reference) !important;
+  border: 1px solid color-mix(in srgb, var(--ob-reference) 40%, transparent);
+}
+
+a.tag[href="#thought/person_note"],
+a.tag[href="#person_note"] {
+  background-color: color-mix(in srgb, var(--ob-person-note) 20%, transparent);
+  color: var(--ob-person-note) !important;
+  border: 1px solid color-mix(in srgb, var(--ob-person-note) 40%, transparent);
+}
+
+a.tag[href="#topic"],
+a.tag[href="#index"] {
+  background-color: color-mix(in srgb, var(--ob-topic) 20%, transparent);
+  color: var(--ob-topic) !important;
+  border: 1px solid color-mix(in srgb, var(--ob-topic) 40%, transparent);
+}
+
+a.tag[href="#person"] {
+  background-color: color-mix(in srgb, var(--ob-people) 20%, transparent);
+  color: var(--ob-people) !important;
+  border: 1px solid color-mix(in srgb, var(--ob-people) 40%, transparent);
+}
+
+/* ---- File Explorer Folder Icons ---- */
+/* Color the folder names in the file tree */
+.nav-folder-title[data-path="Thoughts/Observations"] .nav-folder-title-content {
+  color: var(--ob-observation);
+}
+.nav-folder-title[data-path="Thoughts/Tasks"] .nav-folder-title-content {
+  color: var(--ob-task);
+}
+.nav-folder-title[data-path="Thoughts/Ideas"] .nav-folder-title-content {
+  color: var(--ob-idea);
+}
+.nav-folder-title[data-path="Thoughts/References"] .nav-folder-title-content {
+  color: var(--ob-reference);
+}
+.nav-folder-title[data-path="Thoughts/PersonNotes"] .nav-folder-title-content {
+  color: var(--ob-person-note);
+}
+.nav-folder-title[data-path="Topics"] .nav-folder-title-content {
+  color: var(--ob-topic);
+}
+.nav-folder-title[data-path="People"] .nav-folder-title-content {
+  color: var(--ob-people);
+}
+.nav-folder-title[data-path="Documents"] .nav-folder-title-content {
+  color: var(--ob-document);
+}
+
+/* ---- Colored left border on folder collapse icons ---- */
+.nav-folder-title[data-path="Thoughts/Observations"] {
+  border-left: 3px solid var(--ob-observation);
+}
+.nav-folder-title[data-path="Thoughts/Tasks"] {
+  border-left: 3px solid var(--ob-task);
+}
+.nav-folder-title[data-path="Thoughts/Ideas"] {
+  border-left: 3px solid var(--ob-idea);
+}
+.nav-folder-title[data-path="Thoughts/References"] {
+  border-left: 3px solid var(--ob-reference);
+}
+.nav-folder-title[data-path="Thoughts/PersonNotes"] {
+  border-left: 3px solid var(--ob-person-note);
+}
+.nav-folder-title[data-path="Topics"] {
+  border-left: 3px solid var(--ob-topic);
+}
+.nav-folder-title[data-path="People"] {
+  border-left: 3px solid var(--ob-people);
+}
+.nav-folder-title[data-path="Documents"] {
+  border-left: 3px solid var(--ob-document);
+}
+
+/* ---- Callout Styles for Type Banners ---- */
+/* These match the callout banners injected into thought notes */
+.callout[data-callout="observation"] {
+  --callout-color: 78, 168, 222;
+  --callout-icon: lucide-eye;
+}
+
+.callout[data-callout="task"] {
+  --callout-color: 244, 132, 95;
+  --callout-icon: lucide-check-circle;
+}
+
+.callout[data-callout="idea"] {
+  --callout-color: 87, 204, 153;
+  --callout-icon: lucide-lightbulb;
+}
+
+.callout[data-callout="reference"] {
+  --callout-color: 167, 139, 250;
+  --callout-icon: lucide-bookmark;
+}
+
+.callout[data-callout="person-note"] {
+  --callout-color: 249, 199, 79;
+  --callout-icon: lucide-user;
+}
+
+.callout[data-callout="topic"] {
+  --callout-color: 129, 140, 248;
+  --callout-icon: lucide-hash;
+}
+
+.callout[data-callout="person"] {
+  --callout-color: 251, 146, 60;
+  --callout-icon: lucide-user;
+}
+
+/* Make type callout banners compact — not full block quote style */
+.callout[data-callout="observation"],
+.callout[data-callout="task"],
+.callout[data-callout="idea"],
+.callout[data-callout="reference"],
+.callout[data-callout="person-note"],
+.callout[data-callout="topic"],
+.callout[data-callout="person"] {
+  padding: 4px 12px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+}
+
+.callout[data-callout="observation"] .callout-content,
+.callout[data-callout="task"] .callout-content,
+.callout[data-callout="idea"] .callout-content,
+.callout[data-callout="reference"] .callout-content,
+.callout[data-callout="person-note"] .callout-content,
+.callout[data-callout="topic"] .callout-content,
+.callout[data-callout="person"] .callout-content {
+  display: none;
+}
+
+/* ---- Status styling for deprecated/superseded ---- */
+.callout[data-callout="deprecated"] {
+  --callout-color: 107, 114, 128;
+  --callout-icon: lucide-archive;
+  opacity: 0.7;
+}
+
+.callout[data-callout="superseded"] {
+  --callout-color: 156, 163, 175;
+  --callout-icon: lucide-arrow-right-circle;
+  opacity: 0.7;
+}
+
+/* ---- Search result highlights ---- */
+/* Subtle colored backgrounds in search results based on path */
+.search-result-file-title[data-path*="Observations"] {
+  border-left: 3px solid var(--ob-observation);
+  padding-left: 6px;
+}
+.search-result-file-title[data-path*="Tasks"] {
+  border-left: 3px solid var(--ob-task);
+  padding-left: 6px;
+}
+.search-result-file-title[data-path*="Ideas"] {
+  border-left: 3px solid var(--ob-idea);
+  padding-left: 6px;
+}
+.search-result-file-title[data-path*="References"] {
+  border-left: 3px solid var(--ob-reference);
+  padding-left: 6px;
+}
+.search-result-file-title[data-path*="PersonNotes"] {
+  border-left: 3px solid var(--ob-person-note);
+  padding-left: 6px;
+}
+.search-result-file-title[data-path*="Topics/"] {
+  border-left: 3px solid var(--ob-topic);
+  padding-left: 6px;
+}
+.search-result-file-title[data-path*="People/"] {
+  border-left: 3px solid var(--ob-people);
+  padding-left: 6px;
+}
