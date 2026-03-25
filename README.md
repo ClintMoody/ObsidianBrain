@@ -1,5 +1,5 @@
 <p align="center">
-  <h1 align="center">ObsidianBrain</h1>
+  <img src=".github/banner.svg" alt="ObsidianBrain — Your AI's Memory, Visualized" width="900"/>
 </p>
 
 <p align="center">
